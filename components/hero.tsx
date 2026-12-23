@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One photograph across every viewport.
 const heroPortrait = {
   src: "/images/naiana-hero.png",
-  alt: "Retrato de Naiana Brito de blusa branca e calça bege, em pé junto a uma escadaria",
+  alt: "Retrato de Naiana Brito sorrindo, de blusa preta de paetês, em retrato profissional",
 };
 
 export function Hero() {
